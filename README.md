@@ -41,8 +41,6 @@ Trong phạm vi
 
 Website bán thời trang cơ bản
 
-Quản lý thông tin khách hàng
-
 Kết nối và thao tác với cơ sở dữ liệu MySQL
 
 Triển khai website lên hosting để chạy thực tế
