@@ -1,0 +1,1268 @@
+/* Đặt font chung cho trang */
+* {
+  margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 300; /* Mỏng hơn */
+    text-transform: uppercase; /* Viết in hoa */
+     /* Giãn chữ nhẹ */
+    color: #400000; /* Màu chữ theo yêu cầu */
+}
+
+
+
+/* Định dạng chung cho các phần tử */
+/* Định dạng chung cho các phần tử */
+body {
+    background-color: #f4f4f9; /* Nền sáng giúp nổi bật nội dung */
+    color: #FFF;
+    font-size: 14px;
+    line-height: 1.5;
+	
+}
+
+
+/* Định dạng khung chứa */
+* Định dạng khung chứa */
+.main {
+	
+    max-width: 2700px; /* Tăng kích thước tối đa */
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Định dạng cho phần header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #400000; /* Nền */
+    color: white;
+    border-radius: 8px 8px 0 0;
+    flex-wrap: wrap; /* Giúp header co giãn linh hoạt */
+}
+
+
+.header_col1 img {
+  width: 25%;
+  
+}
+
+.header_col2 {
+  width: 50%;
+  text-align: center;
+}
+
+.header_col3 {
+  width: 25%;
+  text-align: right;
+}
+
+.header img {
+  width: 80px;
+}
+
+.header_2 input[type="text"] {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Định dạng cho phần sidebar */
+/* Định dạng cho danh sách menu */
+.menu1.mainmenu {
+  list-style: none; /* Xóa ký hiệu đầu dòng */
+  display: flex; /* Sắp xếp các mục con theo hàng ngang */
+  justify-content: center; /* Canh giữa các mục theo chiều ngang */
+  padding: 0; /* Xóa khoảng cách mặc định của ul */
+  margin: 0; /* Xóa khoảng cách mặc định của ul */
+  gap: 20px; /* Tạo khoảng cách giữa các mục */
+  background-color: #e9ecef; /* Màu nền */
+  padding: 10px;
+  border-radius: 8px; /* Bo tròn các góc menu */
+}
+
+/* Định dạng cho các mục con */
+.menu1.mainmenu li {
+  display: inline-block; /* Đảm bảo các mục con nằm ngang */
+}
+
+/* Định dạng cho các liên kết */
+.menu1.mainmenu li a {
+  text-decoration: none; /* Bỏ gạch chân */
+  color: #400000; /* Màu chữ */
+  font-weight: 300; /* Mỏng hơn */
+  padding: 10px 15px; /* Khoảng cách bên trong mục */
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  background-color: white; /* Màu nền */
+  border: 1px solid #ccc; /* Viền */
+}
+
+/* Hiệu ứng hover cho liên kết */
+.menu1.mainmenu li a:hover {
+  background-color: #400000; /* Màu nền khi hover */
+  color: white; /* Màu chữ khi hover */
+  
+}
+
+
+/* Định dạng cho phần nội dung chính */
+.content {
+  /* Xóa float và căn chỉnh lại content */
+  margin: 0 auto; /* Căn giữa nếu cần */
+  width: 100%; /* Chiếm toàn bộ chiều rộng */
+  padding: 20px; /* Khoảng cách bên trong */
+  background-color: #fff; /* Màu nền */
+  border-radius: 8px; /* Bo tròn góc nếu cần */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Hiệu ứng đổ bóng */
+}
+
+
+
+/* Định dạng cho menu */
+ul.menu1 {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul.menu1 > li {
+  background-color: #400000;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+ul.menu1 > li > a {
+  color: #fff;
+  padding: 15px 20px;
+  display: block;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+ul.menu1 > li:hover {
+  background-color: #478F8F;
+}
+
+/* Định dạng cho các bảng */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 10px; /* Bo tròn các góc của bảng */
+  /* Đảm bảo các góc bo tròn hiển thị đúng */
+overflow-x: auto;
+ 
+}
+
+table {
+    width: 80%; /* Chiều rộng 80% */
+    margin: 20px auto; /* Căn giữa bảng */
+	
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px; /* Bo tròn các góc của bảng */
+    /* Đảm bảo các góc bo tròn hiển thị đúng */
+	overflow-x: auto;
+	 
+}
+
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: center; /* Căn giữa chữ theo chiều ngang */
+    vertical-align: middle; /* Căn giữa chữ theo chiều dọc */
+    transition: background-color 0.3s ease;
+	
+}
+
+table th {
+    background-color: #400000;
+    color: white;
+	font-size: 16px;
+	
+}
+
+table td {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #003399;
+}
+/* Định dạng cho các bảng */
+/* Định dạng cho các bảng */
+#cuon {
+    display: block; /* Để bảng trở thành khối, giúp hỗ trợ cuộn ngang */
+    overflow-x: auto; /* Hiển thị thanh cuộn ngang nếu cần */
+    width: 80%; /* Chiều rộng 80% */
+    margin: 20px auto; /* Căn giữa bảng */ /* Đảm bảo bảng chiếm toàn bộ chiều rộng container */
+    border-collapse: collapse; /* Gộp viền bảng */
+    min-width: 800px; /* Đảm bảo bảng không quá nhỏ */
+    margin-top: 20px; /* Thêm khoảng cách giữa bảng và nội dung khác */
+    border-radius: 10px; /* Bo tròn các góc của bảng */
+}
+
+#cuon th, #cuon td {
+    padding: 12px 15px; /* Khoảng cách nội dung trong ô */
+    text-align: center; /* Căn giữa nội dung */
+    vertical-align: middle; /* Căn giữa theo chiều dọc */
+    border: 1px solid #ddd; /* Viền ô bảng */
+    transition: background-color 0.3s ease; /* Hiệu ứng hover */
+}
+
+#cuon th {
+    background-color: #006633; /* Màu nền tiêu đề bảng */
+    color: white; /* Chữ trắng */
+    font-weight: bold;
+}
+
+#cuon td {
+    background-color: #f9f9f9; /* Màu nền ô bảng */
+}
+
+#cuon tr:hover {
+    background-color: #f1f1f1; /* Màu nền khi hover */
+}
+
+
+
+
+/* Định dạng cho footer */
+.footer {
+  clear: both;
+  background-color: #E9ECEF;
+  padding: 20px;
+  text-align: center;
+  border-radius: 0 0 8px 8px;
+}
+
+/* Đảm bảo tính đáp ứng cho màn hình nhỏ */
+@media (max-width: 768px) {
+  .sidebar, .main-content {
+      width: 100%;
+      float: none;
+  }
+
+  .header_col1, .header_col2, .header_col3 {
+      width: 100%;
+      text-align: center;
+  }
+
+  ul.menu1 {
+      flex-direction: column;
+  }
+
+  ul.menu1 > li > a {
+      padding: 10px 20px;
+  }
+}
+/* Thêm CSS cho dropdown tài khoản và các phần khác */
+.account-dropdown {
+    position: relative; /* Thiết lập cha để chứa menu con */
+    display: inline-block;
+}
+
+.account-dropdown-btn {
+    padding: 10px 15px;
+    background-color: #400000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.account-dropdown-btn:hover {
+    background-color: #400000;
+}
+
+.account-dropdown-content {
+    display: none; /* Ẩn menu thả xuống mặc định */
+    
+    top: 100%; /* Đặt menu ngay dưới nút */
+    left: 0;
+    background-color: #fff;
+    min-width: 150px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.account-dropdown-content a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.account-dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.account-dropdown:hover .account-dropdown-content {
+    display: block; /* Hiển thị menu khi hover vào dropdown */
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px 16px;
+    margin: 10px 0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+/* Hiệu ứng khi người dùng hover hoặc focus vào các ô nhập liệu */
+input:hover, select:hover, textarea:hover {
+    border-color: #FFFFFF;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #CCC;
+    background-color: #333;
+    color: #fff;
+    outline: none;
+}
+
+/* Định dạng cho nút submit và reset */
+input[type="submit"], input[type="reset"] {
+    background-color: #400000;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 10px 5px;
+}
+
+/* Hiệu ứng hover cho nút submit và reset */
+input[type="submit"]:hover, input[type="reset"]:hover {
+    background-color: #fff;
+    color: #400000;
+    border: 1px solid #400000;}
+input [name="account-dropdown-btn"] {
+	border-color: #FF5733;
+	} 
+
+
+/* Container danh sách sản phẩm */
+.danhsachsanpham {
+  display: flex; /* Thay đổi từ grid sang flex để các sản phẩm hiển thị ngang */
+  flex-wrap: wrap; /* Cho phép các sản phẩm xuống dòng khi không đủ không gian */
+  gap: 20px;
+  padding: 20px;
+  background-color: #f4f4f4; /* Màu nền nhạt */
+  border-radius: 8px;
+}
+
+/* Định dạng từng sản phẩm */
+.sanpham {
+  background-color: #fff; /* Màu nền trắng */
+  padding: 15px;
+  border: 1px solid #ddd; /* Viền nhạt */
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Đổ bóng */
+  text-align: center; /* Căn giữa nội dung */
+  transition: transform 0.3s, box-shadow 0.3s; /* Hiệu ứng hover */
+  flex: 1 1 calc(33.333% - 20px); /* Mỗi sản phẩm chiếm 1/3 chiều rộng của container, trừ đi khoảng cách */
+  box-sizing: border-box;
+}
+
+/* Hiệu ứng hover của sản phẩm */
+.sanpham:hover {
+  transform: translateY(-5px); /* Nổi lên khi hover */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Hình ảnh sản phẩm */
+.sanpham img {
+  max-width: 100%; /* Đảm bảo hình ảnh không vượt quá khung */
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* Tên sản phẩm */
+.sanpham .info h3 {
+  font-size: 16px;
+  color: #400000;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Giá cũ sản phẩm (giá xuất) */
+.sanpham .info .price-old {
+  font-size: 14px;
+  color: #777;
+  text-decoration: line-through; /* Gạch ngang */
+  margin-bottom: 5px;
+}
+
+/* Giá sau khuyến mãi */
+.sanpham .info .price-after {
+  font-size: 18px;
+  color: #e74c3c; /* Màu đỏ tươi cho giá sau khuyến mãi */
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Khuyến mãi sản phẩm */
+.sanpham .info .promo {
+  font-size: 14px;
+  color: #ff5733; /* Màu cam cho khuyến mãi */
+  margin-bottom: 15px;
+}
+
+/* Nút thêm vào giỏ hàng */
+.sanpham .info .btn-add {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #0066cc; /* Màu xanh dương */
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.sanpham .info .btn-add:hover {
+  background-color: CCC; /* Màu đậm hơn khi hover */
+}
+
+/* CSS cho giá cũ và giá sau khuyến mãi */
+.price-old {
+  text-decoration: line-through;
+  color: #ff0000; /* Màu đỏ cho giá cũ */
+  font-size: 14px;
+}
+
+.price-after {
+  color: #400000; /* Màu xanh cho giá sau khuyến mãi */
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.promo {
+  color: #ff6600; /* Màu cam cho phần khuyến mãi */
+  font-size: 14px;
+}
+
+/* chi tiết sản phâm */
+
+/* Style cho toàn bộ trang chi tiết sản phẩm */
+.chitietsanpham {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* Chứa tất cả các phần tử */
+.chitietsanpham {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Hình ảnh chiếm nửa trang */
+.hinhanh{
+  width: 48%;
+}
+
+.hinhanh img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Các thông tin sản phẩm */
+.thongtinsanpham {
+  width: 48%;
+  padding-left: 20px;
+}
+
+/* Tiêu đề sản phẩm */
+.thongtinsanpham h1 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Mô tả, thể loại và số lượng */
+.thongtinsanpham .maloaisp {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.thongtinsanpham .motasp {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Hiển thị giá */
+.thongtinsanpham .gia {
+  margin-bottom: 20px;
+}
+
+.thongtinsanpham .giaxuat{
+  font-size: 18px;
+  text-decoration: line-through;
+  color: #999;
+  margin-right: 10px;
+}
+
+.thongtinsanpham .giasau {
+  font-size: 22px;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.thongtinsanpham.soluong {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Nút thêm vào giỏ hàng */
+.btn-add {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #28a745;
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.btn-add:hover {
+    background-color: #fff;
+    color: #400000;
+    border: 1px solid #400000;}
+
+
+
+/* giỏ hàng */
+/* Giỏ hàng */
+.giohang {
+  width: 80%;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.giohang h2 {
+  text-align: center;
+  color: #333;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.cart-table th, .cart-table td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.cart-table th {
+  background-color: 400000;
+}
+
+.cart-summary {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.cart-summary p {
+  margin: 5px 0;
+}
+
+.cart-summary strong {
+  color: #28a745;
+}
+
+input[type="number"] {
+  width: 60px;
+  padding: 5px;
+}
+
+
+button {
+  padding: 10px 20px;
+  background-color: #400000;
+  color: white;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius:5px;
+}
+
+button:hover {
+    background-color: #fff;
+    color: #400000;
+    border: 1px solid #400000;}
+
+
+
+/* ve chung tôi*/
+
+.about-us-picture {
+  width: 80%;
+  margin: auto;
+  margin-top: 100px;
+  position: relative;
+  padding-top: 38%;
+}
+
+.about-us-picture img {
+  position: absolute;
+  padding-bottom: 30px;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.about-us-container {
+  width: 80%;
+  margin: auto;
+  padding: 40px 0;
+  border-bottom: 1px solid rgb(11, 163, 62);
+}
+
+.about-us-container h1 {
+  margin: auto;
+  text-align: center;
+  font-size: 35px;
+  color: rgb(11, 163, 62);
+  border-bottom: 1px solid rgb(11, 163, 62);
+  width: 30%;
+  padding-bottom: 10px;
+  font-weight: bolder;
+}
+
+.about-us-container .about-us-content {
+  padding-top: 60px;
+  display: flex;
+}
+
+.about-us-container .about-us-content img {
+  width: 45%;
+  height: 100%;
+  padding: 0 20px;
+}
+
+.about-us-container .about-us-content .about-us-intro {
+  padding: 30px 20px;
+  line-height: 26px;
+  border: 0.5px solid rgb(11, 163, 62);
+}
+
+.about-us-container .about-us-content .about-us-intro h3 {
+  text-align: center;
+  font-size: 25px;
+  padding-bottom: 5px;
+}
+
+.about-us-container .about-us-content .about-us-intro h4 {
+  text-align: center;
+  padding-bottom: 10px;
+  font-size: 18px;
+  color: rgb(11, 163, 62);
+}
+
+.about-us-content-2 {
+  display: none;
+}
+
+
+
+
+
+
+@media only screen and (max-width: 900px) {
+  .menu {
+    display: none;
+  }
+
+  .menu-2 {
+    margin-top: 100px;
+    position: fixed;
+    z-index: 1;
+    display: flex;
+    background: white;
+    width: 100%;
+    font-size: 15px;
+    height: 40px;
+    transform-style: flat;
+    border-bottom: 0.2px solid rgb(11, 163, 62);
+    align-items: center;
+  }
+
+  .menu-2 ul {
+    margin: auto;
+    display: flex;
+  }
+
+  .menu-2 ul li {
+    padding: 0 6px;
+  }
+
+  .menu-2 li a {
+    color: rgb(11, 163, 62);
+    font-weight: bold;
+  }
+
+  .slider-container {
+    margin-top: 140px;
+  }
+
+  .product-container .product-item {
+    width: 50%;
+  }
+
+  .tip {
+    width: 75%;
+  }
+
+  .about-us-picture {
+    padding-top: 48%;
+  }
+
+  .about-us-picture img {
+    margin-top: 40px;
+  }
+
+  .about-us-container {
+    width: 80%;
+    margin: auto;
+    padding: 50px 0;
+    border-bottom: 1px solid rgb(11, 163, 62);
+  }
+
+  .about-us-container h1 {
+    font-size: 25px;
+    width: 60%;
+  }
+
+  .about-us-container .about-us-content {
+    display: none;
+  }
+
+  .about-us-content-2 {
+    padding-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .about-us-content-2 img {
+    width: 100%;
+    height: 100%;
+    padding-bottom: 20px;
+  }
+
+  .about-us-content-2 .about-us-intro {
+    padding: 30px 20px;
+    line-height: 26px;
+    border: 0.5px solid rgb(11, 163, 62);
+  }
+
+  .about-us-content-2 .about-us-intro h3 {
+    text-align: center;
+    font-size: 25px;
+    padding-bottom: 5px;
+  }
+
+  .about-us-content-2 .about-us-intro h4 {
+    text-align: center;
+    padding-bottom: 10px;
+    font-size: 18px;
+    color: rgb(11, 163, 62);
+  }
+
+  .product-content {
+    padding: 200px 0 70px 0;
+  }
+
+  .product-content-left {
+    width: 100%;
+  }
+
+  .product-content-right {
+    padding-top: 50px;
+    width: 100%;
+    padding-left: 15%;
+  }
+
+  .cart-container {
+    padding-top: 200px;
+    padding-bottom: 60px;
+    flex-wrap: wrap;
+  }
+
+  .cart-content-left {
+    width: 100%;
+    border-right: none;
+    padding-right: 0px;
+  }
+
+  .cart-content-left table th {
+    font-size: 13px;
+  }
+
+  .cart-content-left table td {
+    font-size: 13px;
+  }
+
+  .cart-content-right {
+    width: 100%;
+    padding-top: 40px;
+    padding-left: 0;
+  }
+
+  .cart-content-right th {
+    font-size: 16px;
+  }
+
+  .cart-content-right table {
+    font-size: 16px;
+  }
+
+  .pay-container {
+    padding-top: 200px;
+    padding-bottom: 40px;
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+  }
+
+  .pay-content-left {
+    width: 100%;
+    border-right: none;
+    padding-top: 40px;
+    padding-right: 0;
+  }
+
+  .pay-content-left .pay-content-left-input {
+    padding-top: 23px;
+    font-size: 18px;
+    margin-left: 0;
+  }
+
+  .pay-content-left .pay-content-left-input input {
+    width: 100%;
+    height: 33px;
+  }
+
+  .pay-content-right {
+    width: 100%;
+    padding-left: 0;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgb(11, 163, 62);
+  }
+}
+
+
+
+/* Toàn trang */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e7c5c5;
+}
+
+/* CSS cho phần header */
+.bia {
+  position: relative;
+  width: 100%;
+  height: 400px; /* Điều chỉnh chiều cao của ảnh */
+  overflow: hidden;
+}
+
+.bia-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Đảm bảo ảnh phủ đầy và không bị méo */
+}
+
+/* Nội dung trang web */
+.content {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Container danh sách sản phẩm */
+.trangchu {
+  display: flex; /* Thay đổi từ grid sang flex để các sản phẩm hiển thị ngang */
+  flex-wrap: wrap; /* Cho phép các sản phẩm xuống dòng khi không đủ không gian */
+  gap: 20px;
+  padding: 20px;
+  background-color: #f4f4f4; /* Màu nền nhạt */
+  border-radius: 8px;
+}
+/* Reset CSS */
+body, h1, h2, h3, a {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+	
+}
+
+p{
+	margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+	color:#400000;
+	}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tổng thể trang */
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.header {
+    position: relative;
+    width: 100%;
+
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.header-overlay h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+/* Sản phẩm container */
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Khoảng cách giữa các sản phẩm */
+    justify-content: space-between; /* Căn đều các sản phẩm ngang */
+}
+
+.product-item {
+    background-color: #fff;        /* Màu nền sản phẩm */
+    padding: 15px;
+    border: 1px solid #ddd;        /* Viền nhạt */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Đổ bóng */
+    text-align: center;
+    width: calc(33.33% - 20px);    /* Chiếm 1/3 container và trừ khoảng cách */
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-item:hover {
+    transform: translateY(-5px); /* Nổi lên khi hover */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.product-item img {
+    border-radius: 8px;
+    margin-bottom: 10px;
+    width: 100%; /* Chiều rộng đầy đủ */
+    height: auto;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.price-old {
+    font-size: 14px;
+    color: #999;
+    text-decoration: line-through; /* Gạch ngang cho giá cũ */
+    margin-bottom: 5px;
+}
+
+.price-after {
+    font-size: 18px;
+    color: #e74c3c; /* Màu đỏ tươi */
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.promo {
+    font-size: 14px;
+    color: #ff5733; /* Màu cam cho khuyến mãi */
+    margin-bottom: 15px;
+}
+
+.btn-details {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0066cc; /* Màu xanh dương */
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-details:hover {
+    background-color: #fff;
+    color: #400000;
+    border: 1px solid #400000;	}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px 0;
+    background-color: #333;
+    color: #fff;
+}
+
+a {
+    color: #400000;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Các sản phẩm */
+.products {
+  display: flex; /* Sử dụng Flexbox để các sản phẩm hiển thị ngang */
+  flex-wrap: wrap; /* Cho phép các sản phẩm xuống dòng nếu không đủ không gian */
+  gap: 20px; /* Khoảng cách giữa các sản phẩm */
+  padding: 20px;
+}
+
+.product-item {
+  flex: 1 1 calc(33.333% - 20px); /* Mỗi sản phẩm chiếm 1/3 chiều rộng của container */
+  box-sizing: border-box; /* Đảm bảo không bị lệch do padding */
+  background-color: #fff; /* Màu nền trắng */
+  padding: 15px;
+  border: 1px solid #ddd; /* Viền nhạt */
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Hiệu ứng đổ bóng */
+  text-align: center; /* Căn giữa nội dung sản phẩm */
+  transition: transform 0.3s, box-shadow 0.3s; /* Hiệu ứng hover */
+}
+
+/* Hiệu ứng hover cho sản phẩm */
+.product-item:hover {
+  transform: translateY(-5px); /* Nổi lên khi hover */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.product-item img {
+  max-width: 100%; /* Đảm bảo hình ảnh không vượt quá khung */
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.product-details h3 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.product-price {
+  font-size: 18px;
+  color: #e74c3c; /* Màu đỏ cho giá */
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.btn-view-detail {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #0066cc; /* Màu xanh dương */
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-view-detail:hover {
+  background-color: #004999; /* Màu đậm hơn khi hover */
+}
+
+.discount-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: red;
+  color: white;
+  padding: 5px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+
+
+
+/* Nội dung sản phẩm bên phải (main content) */
+.main-content {
+  margin-left: 270px; /* Đẩy nội dung sang phải để tránh bị che khuất bởi sidebar */
+  padding: 20px;
+}
+
+/* Responsive: Khi màn hình nhỏ hơn 768px */
+@media (max-width: 768px) {
+  .category-container {
+      width: 100%;
+      top: 70px; /* Sidebar bắt đầu dưới thanh tìm kiếm */
+      height: calc(100% - 70px); /* Chiều cao sidebar */
+      border-right: none;
+      box-shadow: none;
+  }
+
+  .category-container h3 {
+      font-size: 18px;
+  }
+
+  .category-container .category-link {
+      font-size: 14px;
+      padding: 10px;
+  }
+
+  .main-content {
+      margin-left: 0; /* Nội dung sẽ chiếm toàn bộ chiều rộng trên thiết bị di động */
+  }
+}
+
+
+  .search-container {
+      padding: 10px;
+  }
+
+  .sidebar h3 {
+
+      font-size: 18px;
+  }
+
+  .sidebar ul li a {
+      font-size: 14px;
+      padding: 8px;
+  }
+
+  .main-content {
+      margin-left: 0;
+  }
+
+
+/* Quảng cáo ở trang chủ */
+.advertisement {
+  background-color: #d1f3b2; /* Nền nhẹ nhàng cho quảng cáo */
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #c8eeb9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+  max-width: 100%;
+}
+
+.advertisement:hover {
+  transform: scale(1.05); /* Tăng kích thước khi hover */
+}
+
+/* Quảng cáo hình ảnh */
+.advertisement img {
+  width: 100%;
+  max-width: 600px; /* Hình ảnh sẽ không quá lớn */
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Nội dung văn bản trong quảng cáo */
+.advertisement p {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+/* Liên kết quảng cáo không có gạch chân */
+.advertisement-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.advertisement-link:hover {
+  text-decoration: none;
+  color: #0056b3; /* Màu khi hover */
+}
+
+.buy-now {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #400000; /* Màu cam nổi bật */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.buy-now:hover {
+    background-color: #FFF; 
+	color: #400000;
+	}

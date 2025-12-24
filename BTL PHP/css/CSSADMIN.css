@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 300; /* Mỏng hơn */
+    text-transform: uppercase; /* Viết in hoa */
+     /* Giãn chữ nhẹ */
+    color: #400000; /* Màu chữ theo yêu cầu */
+}
+
+/* Định dạng chung cho các phần tử */
+body {
+    background-color: #f4f4f9; /* Nền sáng giúp nổi bật nội dung */
+    color: #FFF;
+    font-size: 14px;
+    line-height: 1.5;
+	
+}
+
+/* Định dạng khung chứa */
+.main {
+	
+    max-width: 2700px; /* Tăng kích thước tối đa */
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Định dạng cho phần header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #400000; /* Nền */
+    color: white;
+    border-radius: 8px 8px 0 0;
+    flex-wrap: wrap; /* Giúp header co giãn linh hoạt */
+}
+
+
+.header_col1 {
+    width: 25%;
+}
+
+.header_col2 {
+    width: 50%;
+    text-align: center;
+}
+
+.header_col3 {
+    width: 25%;
+    text-align: right;
+}
+
+.header img {
+    width: 80px;
+}
+
+.header_2 input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Định dạng cho phần sidebar */
+.header_2 {
+    display: flex; /* Căn ngang */
+    justify-content: space-between; /* Giãn cách đều */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    width: 100%; /* Chiếm toàn bộ chiều rộng */
+    background-color: #e9ecef; /* Màu nền */
+    padding: 10px 20px;
+    border-radius: 0 0 8px 8px; /* Bo góc phía dưới */
+    margin-top: -8px; /* Ghép liền với header */
+}
+
+
+/* Định dạng cho phần nội dung chính */
+.content {
+    /* Đặt khoảng cách với sidebar */
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Định dạng cho menu */
+ul.menu1 {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap; /* Cho phép các mục tự động xuống dòng khi tràn */
+    justify-content: center;
+    gap: 10px;
+}
+
+
+ul.menu1 > li {
+    background-color: #FFFFFF; /* Màu của các nút quản lý */
+    border-radius: 8px;
+}
+
+ul.menu1 > li > a {
+    color: #400000;
+    padding: 15px 20px;
+    display: block;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    white-space: nowrap; /* Giữ chữ trên 1 dòng */
+}
+
+ul.menu1 > li:hover {
+    background-color: #e9ecef;  /* màu hover của các nút quản lý */
+}
+/* Định dạng cho các bảng */  
+table {
+    width: 80%; /* Chiều rộng 80% */
+    margin: 20px auto; /* Căn giữa bảng */
+	
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px; /* Bo tròn các góc của bảng */
+    /* Đảm bảo các góc bo tròn hiển thị đúng */
+	overflow-x: auto;
+	
+	 
+}
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: center; /* Căn giữa chữ theo chiều ngang */
+    vertical-align: middle; /* Căn giữa chữ theo chiều dọc */
+    transition: background-color 0.3s ease;
+	
+}
+
+table th {
+    background-color: #400000;
+    color: white;
+	font-size: 16px;
+	
+}
+
+table td {
+    background-color: #f9f9f9;
+	   
+}
+
+table tr:hover {
+    background-color: #003399;
+}
+/* Định dạng cho các bảng */
+#cuon {
+    display: block; /* Để bảng trở thành khối, giúp hỗ trợ cuộn ngang */
+    overflow-x: auto; /* Hiển thị thanh cuộn ngang nếu cần */
+    width: 90%; /* Chiều rộng 80% */
+    margin: 20px auto; /* Căn giữa bảng */ /* Đảm bảo bảng chiếm toàn bộ chiều rộng container */
+    border-collapse: collapse; /* Gộp viền bảng */
+    min-width: 800px; /* Đảm bảo bảng không quá nhỏ */
+    margin-top: 20px; /* Thêm khoảng cách giữa bảng và nội dung khác */
+    border-radius: 10px; /* Bo tròn các góc của bảng */
+}
+
+#cuon th, #cuon td {
+    padding: 12px 15px; /* Khoảng cách nội dung trong ô */
+    text-align: center; /* Căn giữa nội dung */
+    vertical-align: middle; /* Căn giữa theo chiều dọc */
+    border: 1px solid #ddd; /* Viền ô bảng */
+    transition: background-color 0.3s ease; /* Hiệu ứng hover */
+	
+}
+
+#cuon th {
+    background-color: #400000; /* Màu nền tiêu đề bảng */
+    color: white; /* Chữ trắng */
+    font-weight: bold;
+}
+
+#cuon td {
+    background-color: #f9f9f9; /* Màu nền ô bảng */
+	
+}
+
+#cuon tr:hover {
+    background-color: #f1f1f1; /* Màu nền khi hover */
+}
+
+.size {
+    display: flex;
+    justify-content: space-between; /* Căn đều khoảng cách */
+    gap: 10px; /* Tạo khoảng cách giữa các checkbox */
+}
+
+.size label {
+    display: flex;
+    align-items: center;
+    gap: 5px; /* Khoảng cách giữa ô checkbox và chữ */
+}
+
+
+/* Định dạng cho footer */
+.footer {
+    clear: both;
+    background-color: #E9ECEF;
+    padding: 20px;
+    text-align: center;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Đảm bảo tính đáp ứng cho màn hình nhỏ */
+@media (max-width: 768px) {
+    .sidebar, .main-content {
+        width: 100%;
+        float: none;
+    }
+
+    .header_col1, .header_col2, .header_col3 {
+        width: 100%;
+        text-align: center;
+    }
+
+    ul.menu1 {
+        flex-direction: column;
+    }
+
+    ul.menu1 > li > a {
+        padding: 10px 20px;
+    }
+}
+/* Thêm CSS cho dropdown tài khoản và các phần khác */
+.account-dropdown {
+    position: relative; /* Thiết lập cha để chứa menu con */
+    display: inline-block;
+}
+
+.account-dropdown-btn {
+    padding: 10px 15px;
+    background-color: #400000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.account-dropdown-btn:hover {
+    background-color: #400000;
+}
+
+.account-dropdown-content {
+    display: none; /* Ẩn menu thả xuống mặc định */
+    
+    top: 100%; /* Đặt menu ngay dưới nút */
+    left: 0;
+    background-color: #fff;
+    min-width: 150px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.account-dropdown-content a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.account-dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.account-dropdown:hover .account-dropdown-content {
+    display: block; /* Hiển thị menu khi hover vào dropdown */
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px 16px;
+    margin: 10px 0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+/* Hiệu ứng khi người dùng hover hoặc focus vào các ô nhập liệu */
+input:hover, select:hover, textarea:hover {
+    border-color: #FFFFFF;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #CCC;
+    background-color: #333;
+    color: #fff;
+    outline: none;
+}
+
+/* Định dạng cho nút submit và reset */
+input[type="submit"], input[type="reset"] {
+    background-color: #400000;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 10px 5px;
+}
+
+/* Hiệu ứng hover cho nút submit và reset */
+input[type="submit"]:hover, input[type="reset"]:hover {
+background-color: #fff;
+    color: #400000;
+    border: 1px solid #400000;
+
+}
+input [name="account-dropdown-btn"] {
+	border-color: #FF5733;
+	}
+label {
+    display: inline-block;
+    margin-right: 10px;
+    font-weight: bold;
+}
